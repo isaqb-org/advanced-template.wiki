@@ -14,3 +14,7 @@ As this project is merely a template for your new curriculum, you have to follow
 4. On your local machine, add the newly created repository as new origin for your repository. 
 
 5. Push the master branch to the new origin.
+
+6. Then, create a new branch called `advanced-template` and push it to your new origin. This branch will be used to keep your repository in sync with the template. Details can be found here (TODO: Add link).
+
+You're all setup and good to go. 
